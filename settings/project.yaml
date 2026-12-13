@@ -1,0 +1,7 @@
+apiVersion: stack.versa-stack.io/v1alpha1
+kind: ProjectSettings
+metadata:
+  name: project
+spec:
+  hubTheme: harbor
+  theme: volt
