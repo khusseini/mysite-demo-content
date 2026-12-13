@@ -1,0 +1,202 @@
+apiVersion: stack.versa-stack.io/v1alpha1
+kind: Page
+metadata:
+  name: home
+  annotations:
+    version: default
+    published: true
+    public: true
+    route: /
+spec:
+  route: /
+  seo:
+    shortTitle: Home
+    title: Your new PageKit site
+    description: >-
+      This page was created when the project was scaffolded. Edit it in the
+      hub, or delete it once you have something of your own.
+  content: |
+    [
+      {
+        "uuid": "pagekit-welcome",
+        "componentName": "CraftCanvas",
+        "props": {
+          "componentName": "div",
+          "style": "min-height:100vh;box-sizing:border-box;display:flex;align-items:center;justify-content:center;padding:3rem 1.5rem;background:#0b1020;color:#e6edf7;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"
+        },
+        "slots": {
+          "default": [
+            {
+              "uuid": "pagekit-welcome-card",
+              "componentName": "CraftCanvas",
+              "props": {
+                "componentName": "div",
+                "style": "width:100%;max-width:40rem;background:#111a2e;border:1px solid #1f2a44;border-radius:1rem;padding:2.5rem;box-shadow:0 24px 60px rgba(0,0,0,.45)"
+              },
+              "slots": {
+                "default": [
+                  {
+                    "uuid": "pagekit-welcome-mark",
+                    "componentName": "CraftCanvas",
+                    "props": {
+                      "componentName": "svg",
+                      "style": "display:block;margin-bottom:1.75rem",
+                      "viewBox": "0 0 32 32",
+                      "width": "40",
+                      "height": "40",
+                      "role": "presentation"
+                    },
+                    "slots": {
+                      "default": [
+                        {
+                          "uuid": "pagekit-welcome-mark-outer",
+                          "componentName": "CraftCanvas",
+                          "props": {
+                            "componentName": "path",
+                            "d": "M16 3 29 27H3Z",
+                            "fill": "#00dc82"
+                          },
+                          "slots": {
+                            "default": []
+                          }
+                        },
+                        {
+                          "uuid": "pagekit-welcome-mark-inner",
+                          "componentName": "CraftCanvas",
+                          "props": {
+                            "componentName": "path",
+                            "d": "M16 13 22 27H10Z",
+                            "fill": "#0b1020"
+                          },
+                          "slots": {
+                            "default": []
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "uuid": "pagekit-welcome-eyebrow",
+                    "componentName": "CraftComponentSimpleText",
+                    "props": {
+                      "componentName": "p",
+                      "content": "PAGEKIT",
+                      "style": "margin:0 0 .6rem;font-size:.72rem;font-weight:600;letter-spacing:.18em;color:#00dc82"
+                    },
+                    "slots": {}
+                  },
+                  {
+                    "uuid": "pagekit-welcome-title",
+                    "componentName": "CraftComponentSimpleText",
+                    "props": {
+                      "componentName": "h1",
+                      "content": "Your new site is live",
+                      "style": "margin:0 0 .75rem;font-size:2rem;line-height:1.15;font-weight:700;color:#e6edf7"
+                    },
+                    "slots": {}
+                  },
+                  {
+                    "uuid": "pagekit-welcome-lead",
+                    "componentName": "CraftComponentSimpleText",
+                    "props": {
+                      "componentName": "p",
+                      "content": "If you can read this, the whole path works end to end.",
+                      "style": "margin:0 0 1.75rem;font-size:1.05rem;line-height:1.6;color:#93a4c0"
+                    },
+                    "slots": {}
+                  },
+                  {
+                    "uuid": "pagekit-welcome-steps",
+                    "componentName": "CraftCanvas",
+                    "props": {
+                      "componentName": "ul",
+                      "style": "list-style:none;margin:0 0 2rem;padding:0;display:grid;gap:.6rem;font-size:.95rem;color:#93a4c0"
+                    },
+                    "slots": {
+                      "default": [
+                        {
+                          "uuid": "pagekit-welcome-step-repo",
+                          "componentName": "CraftComponentSimpleText",
+                          "props": {
+                            "componentName": "li",
+                            "content": "\u2713  Your repository was scaffolded."
+                          },
+                          "slots": {}
+                        },
+                        {
+                          "uuid": "pagekit-welcome-step-build",
+                          "componentName": "CraftComponentSimpleText",
+                          "props": {
+                            "componentName": "li",
+                            "content": "\u2713  The site was built from it."
+                          },
+                          "slots": {}
+                        },
+                        {
+                          "uuid": "pagekit-welcome-step-publish",
+                          "componentName": "CraftComponentSimpleText",
+                          "props": {
+                            "componentName": "li",
+                            "content": "\u2713  The build was published to its bucket."
+                          },
+                          "slots": {}
+                        },
+                        {
+                          "uuid": "pagekit-welcome-step-serve",
+                          "componentName": "CraftComponentSimpleText",
+                          "props": {
+                            "componentName": "li",
+                            "content": "\u2713  The proxy served it to you."
+                          },
+                          "slots": {}
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "uuid": "pagekit-welcome-footer",
+                    "componentName": "CraftCanvas",
+                    "props": {
+                      "componentName": "p",
+                      "style": "margin:0;padding-top:1.5rem;border-top:1px solid #1f2a44;font-size:.9rem;line-height:1.7;color:#93a4c0"
+                    },
+                    "slots": {
+                      "default": [
+                        {
+                          "uuid": "pagekit-welcome-footer-lead",
+                          "componentName": "CraftComponentSimpleText",
+                          "props": {
+                            "componentName": "span",
+                            "content": "This page lives in your content repository as "
+                          },
+                          "slots": {}
+                        },
+                        {
+                          "uuid": "pagekit-welcome-footer-path",
+                          "componentName": "CraftComponentSimpleText",
+                          "props": {
+                            "componentName": "code",
+                            "content": "pages/home/default.yaml",
+                            "style": "font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85rem;color:#00dc82"
+                          },
+                          "slots": {}
+                        },
+                        {
+                          "uuid": "pagekit-welcome-footer-tail",
+                          "componentName": "CraftComponentSimpleText",
+                          "props": {
+                            "componentName": "span",
+                            "content": ". Open the hub to make it yours, or delete the file once you have a page of your own."
+                          },
+                          "slots": {}
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
