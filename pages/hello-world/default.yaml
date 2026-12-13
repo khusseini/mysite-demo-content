@@ -2,13 +2,15 @@ apiVersion: stack.versa-stack.io/v1alpha1
 kind: Page
 metadata:
   annotations:
-    published: false
+    published: true
     version: default
   name: hello-world
 spec:
   content: '[{"uuid":"99c32842-3ba3-4496-9245-58aaea10db90","componentName":"CraftCanvas","props":{"componentName":"div"},"slots":{"default":[{"label":"UContainer","componentName":"CraftCanvas","props":{"componentName":"UContainer"},"slots":{"default":[{"label":"section","componentName":"CraftCanvas","props":{"componentName":"section"},"slots":{"default":[{"label":"UBlogPost","componentName":"CraftCanvas","props":{"componentName":"UBlogPost"},"slots":{"default":[]},"uuid":"f714d824-16a9-4d2b-95a9-1e8481ce7ad1","parentUuid":"5978144a-ef33-453b-99c8-c59f259c2c43","slotsPropsPropsMap":{"data":{"title":"$params.$trail[*].label"}}}]},"uuid":"5978144a-ef33-453b-99c8-c59f259c2c43","parentUuid":"ff675207-0145-4d39-b18d-37450d21f0d2","dataBinding":{"service":"ricknmorty","operation":"episodes","method":"GET","type":"single","input":{},"selection":"results
     { air_date characters { created gender id image name species status type } created
     episode id name }","select":"$.results"}}]},"uuid":"ff675207-0145-4d39-b18d-37450d21f0d2","parentUuid":"99c32842-3ba3-4496-9245-58aaea10db90"}]}}]'
+  publishing:
+    fromDate: "2026-12-13T13:25:18.777Z"
   route: hello
   seo:
     shortTitle: hello-world
