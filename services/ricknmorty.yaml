@@ -1,0 +1,12 @@
+apiVersion: stack.versa-stack.io/v1alpha1
+kind: Service
+metadata:
+  name: ricknmorty
+spec:
+  access: direct
+  parameters:
+    auth:
+      scheme: none
+    target:
+      endpoint: https://rickandmortyapi.com/graphql
+  type: graphql
