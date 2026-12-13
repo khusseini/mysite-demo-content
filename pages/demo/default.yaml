@@ -1,0 +1,16 @@
+apiVersion: stack.versa-stack.io/v1alpha1
+kind: Page
+metadata:
+  annotations:
+    published: true
+    version: default
+  name: demo
+spec:
+  content: '[]'
+  publishing:
+    fromDate: "2026-12-13T13:30:52.626Z"
+  route: /demo
+  seo:
+    description: A demo page built through the PageKit MCP.
+    shortTitle: Demo
+    title: PageKit demo
