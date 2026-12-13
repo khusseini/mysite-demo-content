@@ -2,6 +2,7 @@ apiVersion: stack.versa-stack.io/v1alpha1
 kind: Page
 metadata:
   annotations:
+    navOrder: 2
     published: true
     version: christmas-edition
   name: hello-world
@@ -10,7 +11,11 @@ spec:
     { air_date characters { created gender id image name species status type } created
     episode id name }","select":"$.results"}}]},"uuid":"ff675207-0145-4d39-b18d-37450d21f0d2","parentUuid":"99c32842-3ba3-4496-9245-58aaea10db90"}]}}]'
   publishing:
-    fromDate: "2026-12-13T13:25:18.777Z"
+    fromDate: "2026-12-01T08:00:00Z"
+    repeat:
+      every: year
+      multiplier: 1
+    toDate: "2026-12-31T08:00:00Z"
   route: hello
   seo:
     shortTitle: hello-world
