@@ -6,7 +6,15 @@ metadata:
     version: default
   name: demo
 spec:
-  content: '[]'
+  content: '[{"uuid":"f2818cca-013c-423d-a00d-7a8f2414c37e","label":"UMain","componentName":"CraftCanvas","props":{"componentName":"UMain"},"slots":{"default":[{"uuid":"4e8236ef-0903-4192-95a0-497e4a6ec94a","label":"UPageHero","componentName":"CraftCanvas","props":{"componentName":"UPageHero","headline":"Demo","title":"Built
+    by an agent over MCP","description":"This page was created with the PageKit hub''s
+    MCP tools: no editor clicks, just tool calls.","orientation":"vertical"},"slots":{"default":[{"uuid":"f235ec3b-ae91-41be-b8c0-0bd5bbc68cec","label":"UButton","componentName":"UButton","props":{"label":"Back
+    home","to":"/","size":"xl","trailingIcon":"i-lucide-arrow-right"},"slots":{},"visible":true,"parentUuid":"4e8236ef-0903-4192-95a0-497e4a6ec94a"}]},"visible":true,"parentUuid":"f2818cca-013c-423d-a00d-7a8f2414c37e"},{"uuid":"edc3ef6c-95f0-4c24-9fe3-d8cf1b39893d","label":"UContainer","componentName":"CraftCanvas","props":{"componentName":"UContainer"},"slots":{"default":[{"uuid":"1e2a9e0f-097a-44f5-a678-7a4a92c6d98d","label":"UPageGrid","componentName":"CraftCanvas","props":{"componentName":"UPageGrid"},"slots":{"default":[{"uuid":"5c23eb37-e0c3-4da9-9e30-5cf9327612ef","label":"UPageCard","componentName":"CraftCanvas","props":{"componentName":"UPageCard","icon":"i-lucide-blocks","title":"Components","description":"91
+    catalog components, from Nuxt UI sections to form fields.","spotlight":true},"slots":{"header":[],"default":[],"footer":[]},"visible":true,"parentUuid":"1e2a9e0f-097a-44f5-a678-7a4a92c6d98d"},{"uuid":"963db9aa-23e5-4c53-88f0-808f1c086305","label":"UPageCard","componentName":"CraftCanvas","props":{"componentName":"UPageCard","icon":"i-lucide-plug","title":"Services","description":"Bind
+    any HTTP, OpenAPI or GraphQL service to a component.","spotlight":true},"slots":{"header":[],"default":[],"footer":[]},"visible":true,"parentUuid":"1e2a9e0f-097a-44f5-a678-7a4a92c6d98d"},{"uuid":"52ef3aca-cb0a-45cf-927c-6deac0ba3058","label":"UPageCard","componentName":"CraftCanvas","props":{"componentName":"UPageCard","icon":"i-lucide-rocket","title":"Static
+    publish","description":"Publish pages as a static site to your own bucket.","spotlight":true},"slots":{"header":[],"default":[],"footer":[]},"visible":true,"parentUuid":"1e2a9e0f-097a-44f5-a678-7a4a92c6d98d"}]},"visible":true,"parentUuid":"edc3ef6c-95f0-4c24-9fe3-d8cf1b39893d"}]},"visible":true,"parentUuid":"f2818cca-013c-423d-a00d-7a8f2414c37e"},{"uuid":"7dfc2e98-244d-46e0-9d83-80e358612e0a","label":"UContainer","componentName":"CraftCanvas","props":{"componentName":"UContainer"},"slots":{"default":[{"uuid":"75f51662-3f05-482f-9c06-9a568f11eae9","label":"UPageCTA","componentName":"CraftCanvas","props":{"componentName":"UPageCTA","title":"Edit
+    me in the hub","description":"Open the hub to change this page visually, or ask
+    your agent to.","variant":"subtle"},"slots":{"default":[]},"visible":true,"parentUuid":"7dfc2e98-244d-46e0-9d83-80e358612e0a"}]},"visible":true,"parentUuid":"f2818cca-013c-423d-a00d-7a8f2414c37e"}]},"visible":true,"parentUuid":null}]'
   publishing:
     fromDate: "2026-12-13T13:30:52.626Z"
   route: /demo
